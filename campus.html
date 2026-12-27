@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>南开大学津南校区</title>
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <link rel="stylesheet" href="./style.css?v=28" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <aside>
+      <p id="status">正在加载校区模型</p>
+      <div class="views">
+        <button type="button" data-view="campus">全校</button>
+        <button type="button" data-view="muzhai">木斋</button>
+        <button type="button" data-view="library">中心图书馆</button>
+        <button type="button" data-view="top">俯视</button>
+      </div>
+    </aside>
+    <script type="module" src="./campusMain.js?v=3"></script>
+  </body>
+</html>
